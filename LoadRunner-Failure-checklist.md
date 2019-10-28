@@ -12,3 +12,9 @@ Validate the Parameter file and other parameters<br>
 Perform the scenario manually to make sure the functionality is working fine<br>
 Check whether the web_set_user() function is present at the top of your script<br>
 <br><br>
+In few instances, we use test credentials in the script, if those credentials expired or not authorized, script will fail in controller<br>
+Validate whether the user credentials added to the application user group or distribution list<br>
+Some application will have additional layer of security where the user credentials must be added to security group. distribution list or database<br>
+Validate whether the application uses third party or in-house authentication/authorization layer<br>
+Check whether the actual user credentials has access to the application under test(AUT)<br>
+<br><br>
