@@ -18,3 +18,14 @@ Some application will have additional layer of security where the user credentia
 Validate whether the application uses third party or in-house authentication/authorization layer<br>
 Check whether the actual user credentials has access to the application under test(AUT)<br>
 <br><br>
+Validate all the instances of your web/app/db servers are up or not.  Also check load balancer and anyother third party servers are up or not<br>
+check all the web_reg_find and other checkpoints have been updated.  You can leverage web global function as well.<br>
+Have you checked-in the updated script in performance center?<br>
+check whether you are running the actual script/scenario in right project/domain.<br>
+validate whether all the correlations have been handled in the script<br>
+Disable the logging during the load test.  Due to heavy logging controller might go out of memory during testing<br>
+Check LoadRunner Controller/LoadGenerator is operations or not<br>
+Make sure that your application is not being used by other team.  Block your testing window ahead of your testing<br>
+Make sure that you are not running the tests during maintenance window<br>
+Make sure that you are using different machines for LG & Controller<br>
+<br><br>
