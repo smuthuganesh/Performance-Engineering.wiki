@@ -18,12 +18,13 @@
 ### Citrix_ Baseline_Summary_01
 
 ### Scripts
-### S01_<script descriptive name> 
-### S01_IBMWatsonApigeeURL
+### S01_<script descriptive name>_<Web HTTP/HTML protocol><C or JavaScript user><12.55 LR release>_<Release, version of the script>
+### S01_IBMWatsonApigeeURL_WebC12.55_v1.01
 
 ### Transactions
 ### S01_T01_<Transaction descriptive name> 
 ### S01_IBM_A01_Login_T001_EnterLoginCredentials
+
 
 ### vuser_init:
 ### /* -----------------------------------
