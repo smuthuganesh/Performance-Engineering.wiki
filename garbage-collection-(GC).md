@@ -34,7 +34,7 @@
 
 # Java Memory
 * perm> Permanent Generation
-* old-Xmx>  Tenure Generation
+* old-Xmn-Xmx>  Tenure Generation
 * young-Xmn> Eden Space
 * young-Xmn> Survivor Space #1
 * young-Xmn> Survivor Space #2
