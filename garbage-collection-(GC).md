@@ -19,7 +19,7 @@
 ## Footprint - Memory and CPU consumption
 
 # Enable GC logs
-`-XX:+PrintGC (alias -verbose:gc) OR -XX:+PrintGCDetails`
+`-XX:+PrintGC (alias -verbose:gc) OR -XX:+PrintGCDetails`   
 `-XX:+PrintGCDateStamps`
 `-XX:+PrintGCTimeStamps `
 `-Xloggc:/app/logs/jre.gclog`
