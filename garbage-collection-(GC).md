@@ -1,3 +1,7 @@
+#### Identify the live objects in the memory heap
+#### Reclaim resources held by dead objects
+#### Periodically relocate live objects
+
 # GC Log Format
 ## OS version & bits
 ## Physical Memory
