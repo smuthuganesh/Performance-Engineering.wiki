@@ -14,4 +14,4 @@
 3. 200 - 300
 4. Total GC Pause in ms ### GC counts
 
-## Throughput
+## Throughput - percentage of time spend in GC activity
