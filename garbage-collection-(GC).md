@@ -1,10 +1,10 @@
-# Garbage Collectors for Java
-
-# Java version
-
-# Bits
-
-# GC/Memory related JVM arguments
+# GC Log Format
+## OS version & bits
+## JVM Vendor
+## Java version
+## Bits
+## Garbage Collectors for Java (GC Algorithm)
+## GC/Memory related JVM arguments
 
 # KPIs
 ## Latency - GC Pause Time
