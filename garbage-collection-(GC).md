@@ -16,4 +16,4 @@
 
 ## Throughput - percentage of time spend in GC activity
 
-## Footprint - CPU & Memory usage
+## Footprint - Memory and CPU consumption
