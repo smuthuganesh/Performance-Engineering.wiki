@@ -8,5 +8,8 @@
 
 # KPIs
 ## Latency - GC Pause Time
-
+### Duration in ms ### Number of GCs ### Average ### Percentage
+1. 0 - 100
+2. 100 - 200
+3. 200 - 300
 
