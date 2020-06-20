@@ -1,5 +1,6 @@
 # GC Log Format
 ## OS version & bits
+## Physical Memory
 ## JVM Vendor
 ## Java version
 ## Bits
