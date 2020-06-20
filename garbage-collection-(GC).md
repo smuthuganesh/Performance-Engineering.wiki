@@ -28,8 +28,8 @@
 * Young	Old	Metaspace
 *  -Xmn
 * <---->
-*  -Xmx	          -XX:MetaspaceSize
-* <-------------><-------->
+*  -Xmx	          -XX:MetaspaceSize    -Xss
+* <-------------><-------->         <------>
 
 # Free GC Tools
 * https://gceasy.io/
