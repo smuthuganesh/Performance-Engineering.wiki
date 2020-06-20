@@ -15,3 +15,5 @@
 4. Total GC Pause in ms ### GC counts
 
 ## Throughput - percentage of time spend in GC activity
+
+## Footprint - CPU & Memory usage
