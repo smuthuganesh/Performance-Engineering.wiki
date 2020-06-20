@@ -1,12 +1,12 @@
-Garbage Collectors for Java
+# Garbage Collectors for Java
 
-Java version
+# Java version
 
-Bits
+# Bits
 
-GC/Memory related JVM arguments
+# GC/Memory related JVM arguments
 
-KPIs
-
+# KPIs
+## Latency - GC Pause Time
 
 
