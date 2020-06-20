@@ -23,6 +23,7 @@
 `-XX:+PrintGCDateStamps`   
 `-XX:+PrintGCTimeStamps `   
 `-Xloggc:/app/logs/gc-%t.log`   
+`-XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=5 -XX:GCLogFileSize=2M`   
 
 # Java Memory
 * Young	Old	Metaspace
