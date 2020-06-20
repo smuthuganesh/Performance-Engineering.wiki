@@ -28,5 +28,5 @@
 * Young	Old	Metaspace
 *  -Xmn
 * <---->
-*-Xmx	          -XX:MetaspaceSize
+*  -Xmx	          -XX:MetaspaceSize
 * <-------------><-------->
