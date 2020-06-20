@@ -29,12 +29,17 @@
 `-Xloggc:/app/logs/gc-%t.log`   
 `-XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=5 -XX:GCLogFileSize=2M`   
 
+# Utility Tool - Dynamic capture
+`nohup jstat -gc -t $PID 15s > jstat.log 2>&1 &`
+
 # Java Memory
-* Young	Old	Metaspace
-*  -Xmn
-* <---->
-*  -Xmx	          -XX:MetaspaceSize    -Xss
-* <-------------><-------->         <------>
+* <perm> Permanent Generation
+* <old-Xmx>  Tenure Generation
+* <young-Xmn> Eden Space
+* <young-Xmn> Survivor Space #1
+* <young-Xmn> Survivor Space #2
+* Metaspace-XX:MetaspaceSize
+* -Xss
 
 # Free GC Tools
 * https://gceasy.io/
