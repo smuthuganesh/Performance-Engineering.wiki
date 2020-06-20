@@ -7,6 +7,11 @@
 ## Garbage Collectors for Java (GC Algorithm)
 ## GC/Memory related JVM arguments
 
+# Classification of Collectors
+## Concurrent - performs garbage collection work concurrently with the application's own execution
+### 00,01,10,11
+## Parallel - uses multiple CPUs to perform garbage collection
+
 # KPIs
 ## Latency - GC Pause Time
 ### Duration in ms ### Number of GCs ### Average ### Percentage
@@ -33,11 +38,11 @@
 `nohup jstat -gc -t $PID 15s > jstat.log 2>&1 &`
 
 # Java Memory
-* permanent generation} perm/Permanent
-* old generation}-Xmn-Xmx>  Tenured
-* young generation}-Xmn> Eden Space
-* young generation}-Xmn> Survivor Space #1
-* young generation}-Xmn> Survivor Space #2
+* permanent generation}-XX:PermSize -XX:MaxPermSize> perm/Permanent
+* JVM Heap]old generation}-Xms -Xmx>  Tenured
+* JVM Heap]young generation}-Xmn> Eden Space
+* JVM Heap]young generation}-Xmn> Survivor Space 0
+* JVM Heap]young generation}-Xmn> Survivor Space 1
 * Metaspace-XX:MetaspaceSize
 * -Xss
 
