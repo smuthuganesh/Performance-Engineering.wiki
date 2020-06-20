@@ -11,6 +11,12 @@
 ## Concurrent - performs garbage collection work concurrently with the application's own execution
 ### 00,01,10,11
 ## Parallel - uses multiple CPUs to perform garbage collection
+## Stop-the-world - performs garbage collection while the application is completely stopped (opposite of concurrent)
+## Monolithic - performs the entire collection work in a single indivisible step
+## Incremental - performs a garbage collection operation or phase as a series of smaller discrete operations with (potentially long) gaps in between
+## Mostly - means sometimes it isn't (usually means a different fall back mechanism exists)
+## Conservative - if if is unaware of some object references at collection time, or is unsure about whether a field is a reference or not
+## Precise - if it can fully identify and process all object references at the time of collection
 
 # KPIs
 ## Latency - GC Pause Time
