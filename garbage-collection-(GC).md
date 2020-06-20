@@ -23,3 +23,10 @@
 `-XX:+PrintGCDateStamps`   
 `-XX:+PrintGCTimeStamps `   
 `-Xloggc:/app/logs/jre.gclog`   
+
+# Java Memory
+* Young	Old	Metaspace
+*  -Xmn
+* <---->
+*      -Xmx	-XX:MetaspaceSize
+* <-------------><-------->
