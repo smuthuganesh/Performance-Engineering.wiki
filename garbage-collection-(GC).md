@@ -20,6 +20,6 @@
 
 # Enable GC logs
 `-XX:+PrintGC (alias -verbose:gc) OR -XX:+PrintGCDetails`   
-`-XX:+PrintGCDateStamps`
-`-XX:+PrintGCTimeStamps `
-`-Xloggc:/app/logs/jre.gclog`
+`-XX:+PrintGCDateStamps`   
+`-XX:+PrintGCTimeStamps `   
+`-Xloggc:/app/logs/jre.gclog`   
