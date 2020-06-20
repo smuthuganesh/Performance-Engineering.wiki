@@ -22,7 +22,7 @@
 `-XX:+PrintGC (alias -verbose:gc) OR -XX:+PrintGCDetails`   
 `-XX:+PrintGCDateStamps`   
 `-XX:+PrintGCTimeStamps `   
-`-Xloggc:/app/logs/jre.gclog`   
+`-Xloggc:/app/logs/gc-%t.log`   
 
 # Java Memory
 * Young	Old	Metaspace
