@@ -15,6 +15,9 @@
 4. Total GC Pause in ms ### GC counts
 
 ## Throughput - percentage of time spend in GC activity
+1. Minor GC: It’s also called as Scavenge GC. This is the GC, which collects garbage from the Young Generation.
+2. Major GC: This GC collects garbage from the Old Generation
+3. Full GC: This GC collects garbage from all regions i.e. Young, Old, Perm, Metaspace.
 
 ## Footprint - Memory and CPU consumption
 
