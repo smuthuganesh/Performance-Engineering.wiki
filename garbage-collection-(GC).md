@@ -33,11 +33,11 @@
 `nohup jstat -gc -t $PID 15s > jstat.log 2>&1 &`
 
 # Java Memory
-* perm> Permanent Generation
-* old-Xmn-Xmx>  Tenure Generation
-* young-Xmn> Eden Space
-* young-Xmn> Survivor Space #1
-* young-Xmn> Survivor Space #2
+* permanent generation} perm/Permanent
+* old generation}-Xmn-Xmx>  Tenured
+* young generation}-Xmn> Eden Space
+* young generation}-Xmn> Survivor Space #1
+* young generation}-Xmn> Survivor Space #2
 * Metaspace-XX:MetaspaceSize
 * -Xss
 
