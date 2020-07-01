@@ -3,13 +3,23 @@
 #### Periodically relocate live objects
 
 # GC Log Format
-## OS version & bits
+## OS version & bits 
+### cat /etc/redhat-release
+### uname -a
 ## Physical Memory
+### free -h
+## CPU
+### cat /proc/cpuinfo | grep name
+### lscpu
+## Huge Pages
+### cat /proc/meminfo | grep Huge
 ## JVM Vendor
 ## Java version
 ## Bits
+### /u01/app/java/jdk1.8.0_251/bin/java -version
 ## Garbage Collectors for Java (GC Algorithm)
 ## GC/Memory related JVM arguments
+### ps -aef | grep weblogic
 
 # Classification of Collectors
 ## Concurrent - performs garbage collection work concurrently with the application's own execution
