@@ -20,6 +20,9 @@
 ## Quality Center / HPPC link
 Performance Center Users ---> F5 VIP ---> ALM Platform node ---> Performance Center & Lab Management node ---> Performance Center Hosts (Controllers & LGs)
 
+1. 1. ALM Desktop Client => Application Lifecycle Management - Performance Center (12.60)
+1. 2. My Performance Center => Performance Center 12.62 - LoadRunner Enterprise
+
 ### Associate Experience (AE)
 
 ---------------------------
