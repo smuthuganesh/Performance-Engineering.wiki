@@ -1,3 +1,7 @@
+* S29_This-Project_Chromium_TruClientWeb_12.63_v1.0
+* S29_A1_Action_T01_Navigate-Home
+* S29_A1_Action_T04_Reload-Home
+
 ### prepare test data
 ### browser configuration, versions (resolution, cache, cookies, new tab, new window)
 ### close unwanted applications and process
