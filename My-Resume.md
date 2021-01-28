@@ -1,4 +1,5 @@
-* Pulse, Microsoft Outlook, Teams, SharePoint, Network Shared Drives, Citrix
+* Microsoft Outlook, Teams, SharePoint, Network Shared Drives, Citrix
+* Confluence
 * HP Virtual User Generator  
 * HP Performance Center (a.k.a. LoadRunner) 
 * LoadRunner/HPE ALM
