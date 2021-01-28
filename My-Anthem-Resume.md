@@ -19,12 +19,16 @@
 * FiddlerCap Web Recorder
 * Git Bash, GUI
 * Splunk
+* Toad
+* Visual Studio Code
 * OEM FUSION MIDDLEWARE CONTROL 12c
 * OEM Cloud Control 13c
 * SolarWinds
 * Oracle WebLogic Server [Administration Console] 12c
+* Oracle SQL Developer
 * Adobe Analytics (Omniture)
 * MicroSoft PowerBI Desktop
+* WireShark
 * ----------------------------------------------------
 * vendor product version 
 * (browser title / desktop caption)
