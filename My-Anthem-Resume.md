@@ -1,7 +1,6 @@
 * Pulse, Microsoft Outlook, Teams, SharePoint, Network Shared Drives, Citrix
 * HP Virtual User Generator  
 * HP Performance Center (a.k.a. LoadRunner) 
-* ---------------------------------------------------
 * LoadRunner/HPE ALM
 * HPE Performance Center
 * HPE Analysis ?.?
@@ -29,6 +28,7 @@
 * Adobe Analytics (Omniture)
 * MicroSoft PowerBI Desktop
 * WireShark
+* MobaXTerm
 * ----------------------------------------------------
 * vendor product version 
 * (browser title / desktop caption)
