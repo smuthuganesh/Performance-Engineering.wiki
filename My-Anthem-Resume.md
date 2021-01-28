@@ -10,8 +10,11 @@
 * Postman ?.? /  SoapUI
 * Slack
 * Atlassian Jira
+* Atlassian SourceTree
 * Apigee ?.?
 * CA APM // Wily
+* Docker
+* Eclipse
 * Splunk
 * OEM FUSION MIDDLEWARE CONTROL 12c
 * OEM Cloud Control 13c
