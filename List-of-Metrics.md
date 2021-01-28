@@ -29,3 +29,27 @@
 * The Four Golden Signals - Google
 * Resource Monitoring – USE Method
 * Services Monitoring – RED Method
+
+Frontend Apps
+Automatic Entry Points
+System
+DB
+Backends
+Misc
+
+Average Response Time
+Responses Per Interval
+Concurrent Invocation
+Errors Per Interval
+Stall Count
+GC Heap
+% of time in GC for last 15 mins
+JVM Execute Thread Idle Count
+Connection Status
+CPU
+Top 10 slow calls
+Top 10 slow Queries
+OpenSessionCurrentCount
+PendingRequests
+ThreadQueueLength
+ThreadThrougPut
