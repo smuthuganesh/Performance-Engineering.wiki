@@ -24,3 +24,5 @@
 * upstream connection timeout
 * LDAP
 * slowness
+* To Reduce MTTR (Mean-Time-To-Recovery) 
+* To Extend MTBF (Mean-Time-Between-Failure)
