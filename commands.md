@@ -21,3 +21,15 @@ net user /dom
 netsh interface ipv4 show subinterface
 
 ssh -n -q       xxx   id xxx
+
+ss -s
+
+/sbin/sysctl -a | grep fs.file-max
+
+ulimit -n
+
+cat /proc/sys/net/ipv4/ip_local_port_range
+
+cat /proc/sys/net/ipv4/tcp_tw_reuse
+
+/sbin/sysctl -a | grep net.ipv4.tcp_tw_reuse
