@@ -18,6 +18,10 @@
 * Eclipse
 * FiddlerCap Web Recorder
 * Git Bash, GUI
+* HP BSM
+* HP SiteScope
+* Control ^Jobs
+* IBM Tivoli
 * Splunk
 * Toad
 * Visual Studio Code
