@@ -37,7 +37,7 @@ Performance Center Users ---> F5 VIP ---> ALM Platform node ---> Performance Cen
 
 5. eSearch
 
-6. Anthem Vitals
+6. Associate Member Vitals
 
 7. HireNow
 
