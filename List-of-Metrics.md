@@ -26,3 +26,6 @@
 * slowness
 * To Reduce MTTR (Mean-Time-To-Recovery) 
 * To Extend MTBF (Mean-Time-Between-Failure)
+* The Four Golden Signals - Google
+* Resource Monitoring – USE Method
+* Services Monitoring – RED Method
