@@ -13,14 +13,18 @@
 * Atlassian SourceTree
 * Apigee ?.?
 * CA APM // Wily
+* Datadog
 * Docker
 * Eclipse
+* FiddlerCap Web Recorder
+* Git Bash, GUI
 * Splunk
 * OEM FUSION MIDDLEWARE CONTROL 12c
 * OEM Cloud Control 13c
 * SolarWinds
 * Oracle WebLogic Server [Administration Console] 12c
-* Adobe Analytics
+* Adobe Analytics (Omniture)
+* MicroSoft PowerBI Desktop
 * ----------------------------------------------------
 * vendor product version 
 * (browser title / desktop caption)
