@@ -21,3 +21,17 @@
 * 1. https://github.com/drewww/socket.io-benchmarking/blob/master/server.js
 
 * 1. https://wiki.mikejung.biz/ApacheTheory	
+
+* https://www.atlassian.com/git/tutorials
+
+* https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud
+
+* https://try.github.io/
+
+* https://lab.github.com/githubtraining/introduction-to-github?overlay=register-box-overlay
+
+* https://livebook.manning.com/book/front-end-tooling-with-gulp-bower-and-yeoman/table-of-contents/
+
+* ---------
+
+* https://bitbucket.org/dashboard/overview
