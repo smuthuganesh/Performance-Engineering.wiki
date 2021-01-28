@@ -127,3 +127,7 @@
 
 * https://admhelp.microfocus.com/lr/en/2020/help/function_reference/Content/FuncRef/web/examples/lrFuncRef_WVF_w_reg_fnd_Example.htm
 
+* https://softwaresupport.softwaregrp.com/doc/KM00972510
+
+* https://community.microfocus.com/t5/Application-Delivery-Management/Async-Communications-The-WebSocket-protocol-made-easy-in/ba-p/225830
+
