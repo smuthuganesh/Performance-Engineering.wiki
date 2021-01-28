@@ -119,3 +119,11 @@
 
 * https://community.microfocus.com/t5/LoadRunner-User-Discussions/LR-Support-Tip-Ajax-TruClient-Videos-and-knowledge-documents/m-p/598745#.UwycwHft7Sg
 
+* https://docs.oracle.com/en/middleware/fusion-middleware/12.2.1.4/wlstg/intro.html#GUID-DE66D7B4-2A18-44C7-A6B0-55E1E599D0C5
+
+* https://docs.oracle.com/en/middleware/fusion-middleware/weblogic-server/12.2.1.4/intro/intro.html#GUID-64D4DCDA-3F25-4A5E-B658-EEB6170AFD85
+
+* https://jython.readthedocs.io/en/latest/
+
+* https://admhelp.microfocus.com/lr/en/2020/help/function_reference/Content/FuncRef/web/examples/lrFuncRef_WVF_w_reg_fnd_Example.htm
+
