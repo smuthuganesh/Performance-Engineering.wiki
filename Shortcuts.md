@@ -1,26 +1,26 @@
-* 1. https://web.dev/covid19/
+* https://web.dev/covid19/
 
-* 1. https://github.com/h5bp/server-configs-apache/blob/master/h5bp/web_performance/etags.conf
+* https://github.com/h5bp/server-configs-apache/blob/master/h5bp/web_performance/etags.conf
 
-* 1. https://admhelp.microfocus.com/lr/en/12.60-12.63/help/WebHelp/Content/Controller/raw_results_exporter.htm
+* https://admhelp.microfocus.com/lr/en/12.60-12.63/help/WebHelp/Content/Controller/raw_results_exporter.htm
 
-* 1. https://curl.haxx.se/docs/httpscripting.html#Some_debug_tricks
+* https://curl.haxx.se/docs/httpscripting.html#Some_debug_tricks
 
-* 1. https://ec.haxx.se/usingcurl
+* https://ec.haxx.se/usingcurl
 
-* 1. https://hpbn.co/primer-on-latency-and-bandwidth/
+* https://hpbn.co/primer-on-latency-and-bandwidth/
 
-* 1. https://www.kernel.org/doc/Documentation/vm/hugetlbpage.txt
+* https://www.kernel.org/doc/Documentation/vm/hugetlbpage.txt
 
-* 1. https://community.microfocus.com/t5/Application-Delivery-Management/How-to-record-and-enhance-the-browser-s-native-login-prompt-in/ba-p/1618668
+* https://community.microfocus.com/t5/Application-Delivery-Management/How-to-record-and-enhance-the-browser-s-native-login-prompt-in/ba-p/1618668
 
-* 1. https://www.slideshare.net/LevWalkin1/2016tcpkaliwebsocket
+* https://www.slideshare.net/LevWalkin1/2016tcpkaliwebsocket
 
-* 1. https://drewww.github.io/socket.io-benchmarking/
+* https://drewww.github.io/socket.io-benchmarking/
 
-* 1. https://github.com/drewww/socket.io-benchmarking/blob/master/server.js
+* https://github.com/drewww/socket.io-benchmarking/blob/master/server.js
 
-* 1. https://wiki.mikejung.biz/ApacheTheory	
+* https://wiki.mikejung.biz/ApacheTheory	
 
 * https://www.atlassian.com/git/tutorials
 
@@ -32,6 +32,90 @@
 
 * https://livebook.manning.com/book/front-end-tooling-with-gulp-bower-and-yeoman/table-of-contents/
 
-* ---------
-
 * https://bitbucket.org/dashboard/overview
+
+* URLs / Links
+
+* https://www.liquidweb.com/kb/apache-performance-tuning-mpm-directives/
+
+* https://github.com/shangerxin/BookNotes/blob/master/TruClient%20Online%20Document%3BNote%3DErxin.txt
+
+* https://www.perf-tooling.today/
+
+* https://blog.yonatan.dev/monitoring-unused-css-by-unleashing-the-devtools-protocol/
+
+* https://github.com/cyrus-and/chrome-remote-interface
+
+* https://developers.google.com/web/updates/2017/04/headless-chrome
+
+* https://github.com/puppeteer/puppeteer
+
+* https://chromedevtools.github.io/devtools-protocol/
+
+* https://github.com/paulirish/automated-chrome-profiling
+
+* https://github.com/cowchimp/headless-devtools
+
+
+* https://publib.boulder.ibm.com/httpserv/cookbook/Major_Tools-Garbage_Collection_and_Memory_Visualizer_GCMV.html
+
+* https://ca-broadcom.wolkenservicedesk.com/external/article?articleId=20331
+
+* https://community.microfocus.com/t5/Application-Delivery-Management/Enhancing-the-number-of-TruClient-Vusers-using-Terminal-Services/ba-p/226067
+
+* https://speedcurve.com/blog/an-analysis-of-chromiums-paint-timing-metrics/
+
+* https://web.dev/measure
+
+* https://medium.com/@addyosmani
+
+* https://kinsta.com/blog/google-pagespeed-insights/
+
+* https://kinsta.com/learn/speed-up-wordpress/
+
+* https://devcenter.heroku.com/articles/increasing-application-performance-with-http-cache-headers#http-cache-headers
+
+* http://publib.boulder.ibm.com/httpserv/ihsdiag/mpmstats_module_timing.html#appendix
+
+* http://publib.boulder.ibm.com/httpserv/ihsdiag/2.0/mod_mpmstats.html
+
+* http://publib.boulder.ibm.com/httpserv/ihsdiag/ihs_performance.html#specific-performance-symptoms
+
+* https://www.ibm.com/developerworks/library/co-websphere-access-feature/index.html
+
+* https://docs.adobe.com/help/en/analytics/implementation/analytics-basics/data-collection-overview.html
+
+* https://www.loggly.com/ultimate-guide/apache-logging-basics/
+
+* https://www.ibm.com/support/pages/sites/default/files/support/swg/swgdocs.nsf/0/571e6a3816ec29238525793700493b8a/%24FILE/WSTE-11102011-IntroductionWebServerDebuggingIBMHTTPServer.pdf
+
+* https://www-01.ibm.com/support/docview.wss?uid=swg27035752&aid=1
+
+* https://www-01.ibm.com/support/docview.wss?uid=swg27039645&aid=1
+
+* http://publib.boulder.ibm.com/httpserv/ihsdiag/errorlog.html
+
+* https://ca-broadcom.wolkenservicedesk.com/external/article?articleId=20331
+
+* https://docops.ca.com/ca-apm/10-7/en/implementing-agents/java-agent/install-the-java-agent/configure-application-server-to-use-the-java-agent/oracle-weblogic
+
+* https://devcentral.f5.com/s/articles/understanding-performance-metrics-and-network-traffic-31962
+
+* http://publib.boulder.ibm.com/httpserv/ihsdiag/questions.html
+
+* https://docs.oracle.com/middleware/1221/webtier/develop-plugin/apache.htm#PLGWL395
+
+* https://www.datadoghq.com/blog/monitoring-apache-web-server-performance/
+
+* https://www.datadoghq.com/blog/monitoring-101-collecting-data/
+
+* https://docs.oracle.com/cd/E23943_01/web.1111/e13701/web_server.htm#CNFGD193
+
+* https://docs.adobe.com/content/help/en/dtm/using/c-overview.html
+
+* https://www.youtube.com/watch?v=IRZxBZ-uiXM
+
+* https://www.ibm.com/support/knowledgecenter/en/SS3KLZ/com.ibm.java.diagnostics.dbda.isav4.doc/docs/overview.html
+
+* https://community.microfocus.com/t5/LoadRunner-User-Discussions/LR-Support-Tip-Ajax-TruClient-Videos-and-knowledge-documents/m-p/598745#.UwycwHft7Sg
+
