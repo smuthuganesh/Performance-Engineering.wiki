@@ -2,6 +2,9 @@
 * S29_A1_Action_T01_Navigate-Home
 * S29_A1_Action_T04_Reload-Home
 
+* Joe Colantonio Founder, TestGuild
+* James Pulley
+
 ### prepare test data
 ### browser configuration, versions (resolution, cache, cookies, new tab, new window)
 ### close unwanted applications and process
