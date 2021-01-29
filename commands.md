@@ -43,3 +43,16 @@ in eth1/32 counters errors
  show int ethernet 1/8
 rface resets
 Test-NetConnection xxxx -port 443
+
+perf record -g -p (PID) 
+perf record -e page-faults -p PID -g -- sleep 120
+perf record -e context-switches -p PID -g -- sleep 5
+perf record -e block:block_rq_insert -a -g -- sleep 60
+
+java -XX:NativeMemoryTracking=summary HelloWorld
+		-XX:NativeMemoryTracking=[off|summary|detail]
+
+jcmd 100277 VM.native_memory
+jcmd 100277 VM.native_memory baseline
+jcmd 100277 VM.native_memory detail.diff
+jcmd 100277 VM.native_memory summary.diff
