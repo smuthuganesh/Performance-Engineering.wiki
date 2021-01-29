@@ -56,3 +56,8 @@ jcmd 100277 VM.native_memory
 jcmd 100277 VM.native_memory baseline
 jcmd 100277 VM.native_memory detail.diff
 jcmd 100277 VM.native_memory summary.diff
+
+
+cat /proc/meminfo | grep Huge
+cat /proc/sys/vm/swappiness
+/etc/sysctl.conf vm.swappiness, vm.nr_hugepages
