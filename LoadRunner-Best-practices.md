@@ -5,6 +5,12 @@
 * Joe Colantonio Founder, TestGuild
 * James Pulley
 
+* HP PC - PAL import
+* NEL Report to
+* Header set Link 
+* Header set NEL
+* Header set Report-To
+
 ### prepare test data
 ### browser configuration, versions (resolution, cache, cookies, new tab, new window)
 ### close unwanted applications and process
