@@ -41,11 +41,11 @@
 * Kanban
 * IBM Watson Assistant
 * Zeplin
---------------------------------
-ADExplorer.exe
-oc.exe
-jq-win64.exe
-curl-7.72.0_5-win64-mingw
-libwebp-1.1.0-windows-x64
-MemoryAnalyzer-1.9.1.20190826-win32.win32.x86_64
-Dex-master
+* --------------------------------
+* ADExplorer.exe
+* oc.exe
+* jq-win64.exe
+* curl-7.72.0_5-win64-mingw
+* libwebp-1.1.0-windows-x64
+* MemoryAnalyzer-1.9.1.20190826-win32.win32.x86_64
+* Dex-master
