@@ -33,3 +33,13 @@ cat /proc/sys/net/ipv4/ip_local_port_range
 cat /proc/sys/net/ipv4/tcp_tw_reuse
 
 /sbin/sysctl -a | grep net.ipv4.tcp_tw_reuse
+
+show sys connection cs-client-addr <ipaddr>
+
+ip arp
+mac ad xxx.
+int xxxx
+in eth1/32 counters errors
+ show int ethernet 1/8
+rface resets
+Test-NetConnection xxxx -port 443
