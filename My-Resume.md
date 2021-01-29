@@ -21,7 +21,7 @@
 * HP BSM
 * HP SiteScope
 * Control ^Jobs
-* IBM Tivoli
+* IBM Tivoli / TEP
 * Splunk
 * Toad
 * Visual Studio Code
