@@ -1,3 +1,6 @@
+* - stack trace versus thread dump
+* - core vs heap dump
+
 # Web  
 
 ## Intermediate
